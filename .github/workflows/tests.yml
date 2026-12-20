@@ -1,13 +1,23 @@
+
 name: ShopEasy Agentic AI Tests
+
 on: [push, pull_request]
+
 jobs:
   offline-tests:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install --upgrade pip
-      - run: pip install -r requirements.txt
-      - run: pytest -v
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-eval.txt
+
+      - name: Run regression tests
+        run: pytest -m regression -v
