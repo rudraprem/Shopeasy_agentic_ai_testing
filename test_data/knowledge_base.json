@@ -1,0 +1,26 @@
+[
+  {
+    "id": "KB-001",
+    "text": "ShopEasy customers can check order status using the order ID from their confirmation email."
+  },
+  {
+    "id": "KB-002",
+    "text": "Electronics can be returned within 15 days, unopened, with proof of purchase."
+  },
+  {
+    "id": "KB-003",
+    "text": "Clothing can be returned within 30 days if unused and with original tags."
+  },
+  {
+    "id": "KB-004",
+    "text": "Food items are returnable only if damaged or incorrect on delivery. Report the issue within 48 hours."
+  },
+  {
+    "id": "KB-005",
+    "text": "Customers should contact ShopEasy support if an order remains in processing beyond the expected dispatch date."
+  },
+  {
+    "id": "KB-006",
+    "text": "Refunds are processed to the original payment method after the returned item passes inspection."
+  }
+]

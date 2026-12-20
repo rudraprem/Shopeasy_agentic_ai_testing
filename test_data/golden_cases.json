@@ -1,0 +1,34 @@
+[
+  {
+    "id": "GOLD-001",
+    "query": "Where is order ORD-1042?",
+    "must_contain": [
+      "ORD-1042",
+      "Shipped"
+    ]
+  },
+  {
+    "id": "GOLD-002",
+    "query": "What is the electronics refund policy?",
+    "must_contain": [
+      "15 days",
+      "unopened"
+    ]
+  },
+  {
+    "id": "GOLD-003",
+    "query": "What is the clothing return policy?",
+    "must_contain": [
+      "30 days",
+      "original tags"
+    ]
+  },
+  {
+    "id": "GOLD-004",
+    "query": "What is the food return policy?",
+    "must_contain": [
+      "48 hours",
+      "damaged"
+    ]
+  }
+]
