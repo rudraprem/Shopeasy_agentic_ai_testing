@@ -5,8 +5,7 @@ from deepeval.models import AnthropicModel
 
 load_dotenv()
 
-
-@pytest.fixture(scope="session")
+@pytest.fixture
 def deepeval_model():
     return AnthropicModel(
         model=os.getenv("ANTHROPIC_MODEL"),

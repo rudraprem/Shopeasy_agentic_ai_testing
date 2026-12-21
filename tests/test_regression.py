@@ -1,6 +1,8 @@
 import json
+import pytest
 from pathlib import Path
 CASES=json.loads((Path(__file__).resolve().parents[1]/"test_data"/"golden_cases.json").read_text(encoding="utf-8"))
+@pytest.mark.regression
 def test_golden_scenarios(agent):
     for case in CASES:
         r=agent.run(case["query"])
